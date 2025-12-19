@@ -1,0 +1,11 @@
+Here is the machinery under the hood:
+
+-Streamlit: Used this to build the UI quickly without dealing with complex web frameworks.
+
+-Google Gemini Pro & LangChain: These act as the 'brain' of the bot, handling the context and generating answers.
+
+-FAISS-CPU / ChromaDB: I used these for vector storage so the bot can search through the PDFs in milliseconds.
+
+-PyPDF2: Simple utility to read the raw PDF files.
+
+-Python-dotenv: Just to manage environment variables and keep my API keys safe
